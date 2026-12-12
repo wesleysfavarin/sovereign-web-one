@@ -42,7 +42,7 @@ class WebOne(unittest.TestCase):
             self.assertEqual((ROOT / (source if isinstance(source, str) else source["path"])).resolve(), PLUGIN)
         for path in ["plugin.json", ".codex-plugin/plugin.json", ".claude-plugin/plugin.json"]:
             data = read(PLUGIN / path)
-            self.assertEqual((data["name"], data["version"]), (NAME, "1.0.0"))
+            self.assertEqual((data["name"], data["version"]), (NAME, "1.1.0"))
         self.assertEqual(list(PLUGIN.rglob("SKILL.md")), [BASE / "SKILL.md"])
         self.assertIn("name: " + NAME, (BASE / "SKILL.md").read_text(encoding="utf-8").splitlines())
 

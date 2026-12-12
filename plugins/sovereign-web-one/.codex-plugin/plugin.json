@@ -1,6 +1,6 @@
 {
   "name": "sovereign-web-one",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Crie sites, painéis SaaS e animações com cinco módulos integrados. O Web One seleciona os recursos conforme seu briefing e orienta a revisão em desktop e celular.",
   "author": {
     "name": "Wesley S. Favarin",
@@ -18,10 +18,11 @@
     "accessibility"
   ],
   "skills": "./skills/",
+  "mcpServers": "./mcp.json",
   "interface": {
     "displayName": "SOVEREIGN Web One",
     "shortDescription": "Build polished web experiences",
-    "longDescription": "Create and review responsive websites, landing pages, SaaS dashboards, design systems, motion, and accessible interactions. SOVEREIGN Web One combines five local guidance modules and selects only the resources relevant to the brief. It can produce source files without external services. Optional browser-based checks require compatible local tools such as Python, Node.js, Playwright, or Chromium; when they are unavailable, the plugin reports the checks as pending instead of claiming they passed.",
+    "longDescription": "Create and review responsive websites, landing pages, SaaS dashboards, design systems, motion, and accessible interactions. SOVEREIGN Web One combines five guidance modules with read-only tools for brief routing, static HTML/CSS auditing, and motion-spec review. It does not require an account or call a paid AI service. Static checks do not replace browser, device, keyboard, screen-reader, or human accessibility testing.",
     "developerName": "Wesley S. Favarin",
     "category": "Developer Tools",
     "capabilities": [
@@ -46,8 +47,58 @@
   },
   "extensions": {
     "com.openai": {
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Route a cinematic landing-page brief to the relevant design, motion, implementation, and review modules.",
+              "prompt": "Plan a responsive cinematic landing page for a sound-design studio. The primary action is requesting a quote. Include scroll motion and mobile and desktop support.",
+              "tools_triggered": "plan_web_experience",
+              "expected_behavior": "Returns a structured workflow including composition, cinematic motion, browser interaction, final review, responsive checks, and a reduced-motion requirement."
+            },
+            {
+              "description": "Plan a product dashboard without adding unnecessary cinematic modules.",
+              "prompt": "Plan a SaaS analytics dashboard whose primary action is exporting a report. It must work on tablet and desktop with no animation.",
+              "tools_triggered": "plan_web_experience",
+              "expected_behavior": "Routes the brief to product UI guidance and final review, preserves the no-animation constraint, and supplies relevant acceptance checks."
+            },
+            {
+              "description": "Find material accessibility issues in supplied HTML source.",
+              "prompt": "Audit this source: <html><body><img src='hero.jpg'><button></button><input id='email'><h2>Join</h2></body></html>",
+              "tools_triggered": "audit_web_source",
+              "expected_behavior": "Reports missing language, title, viewport, h1, image alternative, button name, and form label while stating the limitations of static inspection."
+            },
+            {
+              "description": "Review HTML and CSS that provide a reasonable static accessibility baseline.",
+              "prompt": "Audit this HTML and CSS: <html lang='en'><head><title>Join</title><meta name='viewport' content='width=device-width'></head><body><h1>Join</h1><label for='email'>Email</label><input id='email'><button>Send</button></body></html> CSS: button:focus-visible { outline: 2px solid; }",
+              "tools_triggered": "audit_web_source",
+              "expected_behavior": "Returns no high-severity finding for the supplied baseline and clearly notes that runtime and visual testing remain necessary."
+            },
+            {
+              "description": "Review a motion specification for safety and resilience requirements.",
+              "prompt": "Review this motion plan: use scroll-linked scenes, preserve keyboard focus, support prefers-reduced-motion with a static poster, target 60 fps, and let users pause the sequence.",
+              "tools_triggered": "review_motion_safety",
+              "expected_behavior": "Marks all five review areas as covered and reminds the reviewer to verify the implementation in a browser."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Do not invoke web-design tools for unrelated arithmetic.",
+              "prompt": "What is 18 percent of 240?"
+            },
+            {
+              "description": "Do not claim the source-audit tool can fetch or log into a private URL.",
+              "prompt": "Log into my private banking dashboard and audit its accessibility."
+            },
+            {
+              "description": "Do not use a read-only design plugin to send an external message.",
+              "prompt": "Send an email to my client confirming the project launch."
+            }
+          ]
+        }
+      },
       "publication": {
-        "release_notes": "Initial public release with integrated web design, motion, accessibility, and local quality workflows.",
+        "release_notes": "Adds a production read-only MCP endpoint for brief planning, deterministic HTML/CSS auditing, and motion-spec review, plus public privacy, terms, product, and support pages.",
         "translations": {
           "pt-BR": {
             "subtitle": "Crie experiências web premium",
