@@ -47,7 +47,7 @@ Escolha o seu ambiente. O catálogo `sovereign-one` oferece uma única instalaç
 
 ```bash
 codex plugin marketplace add wesleysfavarin/sovereign-web-one
-codex plugin add sovereign-web-one@sovereign-one
+codex plugin add sovereign-web-one-mcp@sovereign-one
 codex plugin list
 ```
 

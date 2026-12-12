@@ -38,7 +38,7 @@ No terminal com Claude Code instalado, execute uma vez.
 
 ```bash
 claude plugin marketplace add wesleysfavarin/sovereign-web-one
-claude plugin install sovereign-web-one@sovereign-one
+claude plugin install sovereign-web-one-mcp@sovereign-one
 claude plugin list
 ```
 
@@ -52,7 +52,7 @@ Use uma versão que ofereça `codex plugin`. No terminal, registre a fonte Git e
 
 ```bash
 codex plugin marketplace add wesleysfavarin/sovereign-web-one
-codex plugin add sovereign-web-one@sovereign-one
+codex plugin add sovereign-web-one-mcp@sovereign-one
 codex plugin list
 ```
 

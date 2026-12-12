@@ -10,6 +10,7 @@ import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
 NAME = "sovereign-web-one"
+PACKAGE_NAME = "sovereign-web-one-mcp"
 PLUGIN = ROOT / "plugins" / NAME
 BASE = PLUGIN / "skills" / NAME
 MODULES = BASE / "modules"
@@ -37,12 +38,12 @@ class WebOne(unittest.TestCase):
             catalog = read(ROOT / path)
             self.assertEqual(catalog["name"], "sovereign-one")
             entry, = catalog["plugins"]
-            self.assertEqual(entry["name"], NAME)
+            self.assertEqual(entry["name"], PACKAGE_NAME)
             source = entry["source"]
             self.assertEqual((ROOT / (source if isinstance(source, str) else source["path"])).resolve(), PLUGIN)
         for path in ["plugin.json", ".codex-plugin/plugin.json", ".claude-plugin/plugin.json"]:
             data = read(PLUGIN / path)
-            self.assertEqual((data["name"], data["version"]), (NAME, "1.1.0"))
+            self.assertEqual((data["name"], data["version"]), (PACKAGE_NAME, "1.1.0"))
         self.assertEqual(list(PLUGIN.rglob("SKILL.md")), [BASE / "SKILL.md"])
         self.assertIn("name: " + NAME, (BASE / "SKILL.md").read_text(encoding="utf-8").splitlines())
 

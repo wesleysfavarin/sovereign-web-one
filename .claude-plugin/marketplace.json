@@ -6,7 +6,7 @@
   },
   "plugins": [
     {
-      "name": "sovereign-web-one",
+      "name": "sovereign-web-one-mcp",
       "description": "Crie sites, painéis SaaS e animações com cinco módulos integrados. O Web One seleciona os recursos conforme seu briefing e orienta a revisão em desktop e celular.",
       "source": "./plugins/sovereign-web-one"
     }

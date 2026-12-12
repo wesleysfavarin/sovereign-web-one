@@ -5,7 +5,7 @@
   },
   "plugins": [
     {
-      "name": "sovereign-web-one",
+      "name": "sovereign-web-one-mcp",
       "source": {
         "source": "local",
         "path": "./plugins/sovereign-web-one"

@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "sovereign-web-one",
+  "name": "sovereign-web-one-mcp",
   "version": "1.1.0",
   "description": "Crie sites, painéis SaaS e animações com cinco módulos integrados. O Web One seleciona os recursos conforme seu briefing e orienta a revisão em desktop e celular.",
   "author": {
