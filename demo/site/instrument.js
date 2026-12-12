@@ -2,6 +2,16 @@
 (()=>{
 'use strict';
 const $=s=>document.querySelector(s), canvas=$('canvas'),c=canvas.getContext('2d');
+// Keep the DOM order aligned with the wrapped controls on phones.
+const narrowControls=matchMedia('(max-width:700px),(max-aspect-ratio:4/5)');
+function syncControls(){
+ const pauseButton=$('#pause'), slider=$('.mix'), active=document.activeElement;
+ if(narrowControls.matches) slider.before(pauseButton);
+ else slider.after(pauseButton);
+ if(active===pauseButton) pauseButton.focus({preventScroll:true});
+}
+syncControls();
+narrowControls.addEventListener('change',syncControls);
 const scenes=[
  ['Dunas',110,'#f2f3ee','#191912','#f74b20',[1,1.5,2.004,2.5,3.01]],
  ['Bruma',147,'#e6e8ef','#1b2030','#9077cc',[1,1.19,1.498,2.002,2.99]],

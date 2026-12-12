@@ -1,4 +1,0 @@
-interface:
-  display_name: "AI UI/UX Motion Engine"
-  short_description: "Planeje e valide cenas 3D e vídeos guiados por rolagem"
-  default_prompt: "Use $ai-ui-ux-motion-engine para esta tarefa. Planeje e valide cenas 3D e vídeos guiados por rolagem."

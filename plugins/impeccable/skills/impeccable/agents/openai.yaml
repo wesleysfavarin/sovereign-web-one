@@ -1,4 +1,0 @@
-interface:
-  display_name: "Impeccable"
-  short_description: "Revise hierarquia, acessibilidade e acabamento da interface"
-  default_prompt: "Use $impeccable para esta tarefa. Revise hierarquia, acessibilidade e acabamento da interface."

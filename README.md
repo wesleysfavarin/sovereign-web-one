@@ -1,63 +1,57 @@
-# SOVEREIGN Premium Web Design Suite
+# SOVEREIGN Web One
 
-**Seis plugins para projetar, animar e revisar interfaces.** A suíte lê o briefing em português ou inglês e sugere quais dos cinco módulos usar. Um painel de estoque e uma página de áudio interativa pedem decisões diferentes. Os dois exemplos estão aqui para você testar.
+**Um plugin, cinco módulos de design e um único pedido.** Descreva o que deseja criar ou revisar. O Web One escolhe os guias e as ferramentas que combinam com a tarefa. Um painel de estoque sem animação usa dois módulos. A experiência sonora Maré usa os cinco.
 
-[Instalação](docs/INSTALACAO.md) · [Tutorial para vídeo](docs/TUTORIAL.md) · [English](docs/EN.md) · [Créditos e licenças](THIRD_PARTY.md)
+[ChatGPT Work](docs/INSTALACAO.md#chatgpt-work) · [Claude](docs/INSTALACAO.md#claude) · [Claude Code](docs/INSTALACAO.md#claude-code) · [Codex](docs/INSTALACAO.md#codex) · [Tutorial para vídeo](docs/TUTORIAL.md) · [Créditos](THIRD_PARTY.md)
 
-[![Maré, paisagem Dunas com um sol laranja e linhas topográficas em movimento](docs/images/dunas.jpg)](demo/Mare-previa.mp4)
+[![Maré, experiência sonora interativa com linhas topográficas e sol laranja](docs/images/dunas.jpg)](demo/Mare-previa.mp4)
 
-## Experimente em um minuto
+## Comece aqui
 
-Baixe o repositório em **Code → Download ZIP**, extraia a pasta e abra [demo/Mare.html](demo/Mare.html) no navegador. No GitHub, o link do HTML mostra o arquivo. Para interagir, abra a cópia baixada. Não precisa de servidor, cartão, chave ou cadastro para essa demonstração.
+**Compatibilidade** — Instalação local testada no Codex CLI. Work e Claude aguardam confirmação nos aplicativos. A verificação de segurança do Work recusou o salvamento pessoal automático. Veja [os resultados e limites](docs/QUALIDADE.md).
 
-Clique em **Ouvir**, ajuste a intensidade e use ← e → para navegar. A página sintetiza o áudio localmente e respeita a preferência por movimento reduzido.
+- **Claude web ou Desktop** — Em Personalizar → Plugins → Adicionar → Adicionar marketplace, escolha repositório e informe `wesleysfavarin/sovereign-web-one`. Adicione o plugin do catálogo `sovereign-one`.
+- **ChatGPT Work no desktop** — [Baixe e extraia o projeto](https://github.com/wesleysfavarin/sovereign-web-one/archive/refs/heads/main.zip). No cliente com suporte a projetos locais, abra a pasta que contém `plugins` e `demo`. Siga o [passo a passo](docs/INSTALACAO.md#chatgpt-work) para selecionar a fonte e instalar.
+- **Só quero experimentar** — Extraia o mesmo ZIP e abra [demo/Mare.html](demo/Mare.html) no navegador. Clique em **Ouvir**, use as setas e ajuste a intensidade. O som e as paisagens são gerados localmente. O HTML aberto no GitHub mostra o código.
+
+Após instalar, abra uma conversa e selecione Web One. Experimente este pedido.
+
+> Crie uma página para um estúdio de música independente. Use um pôster interativo com três ambientes sonoros, áudio só após o clique e uma opção de pausar o movimento. Teste o teclado e o celular. Entregue os arquivos locais, sem publicar.
 
 | Bruma | Maré alta |
 |---|---|
-| ![Bruma, montanhas escuras e sol lilás](docs/images/bruma.jpg) | ![Maré alta, ondas e sol verde](docs/images/mare-alta.jpg) |
+| ![Montanhas em tons de violeta](docs/images/bruma.jpg) | ![Ondas em tons de verde](docs/images/mare-alta.jpg) |
 
-[Vídeo de 9 segundos, sem som](demo/Mare-previa.mp4) · [Código do site](demo/site/) · [Briefing](demo/BRIEF.md) · [Direção visual](demo/DESIGN.md)
+[Vídeo de 9 segundos](demo/Mare-previa.mp4) · [Código editável](demo/site/) · [Briefing do Maré](demo/BRIEF.md) · [Testes e limites](docs/QUALIDADE.md)
 
-## Veja a seleção automática
+## Por dentro do plugin
 
-Com Git e Python 3.10 ou superior, execute no terminal.
-
-```bash
-git clone https://github.com/wesleysfavarin/sovereign-premium-web-design-suite-plugin.git
-cd sovereign-premium-web-design-suite-plugin
-python3 scripts/suite.py demo/BRIEF.md
-python3 scripts/suite.py demo/DASHBOARD.md
-```
-
-O primeiro comando de seleção encontra os cinco módulos. O segundo escolhe UI/UX Pro Max e Impeccable. O modo padrão apenas lê os arquivos e exibe o plano em JSON. A criação do site é conduzida pelo agente com o briefing, os guias, o código e os testes. Consulte [como instalar e executar a suíte](docs/INSTALACAO.md).
-
-## Escolha o módulo certo
-
-| Plugin | Quando usar |
+| Módulo incorporado | O que acrescenta |
 |---|---|
-| [SOVEREIGN Premium Web Design Suite](plugins/premium-web-design-suite/) | Selecionar os módulos, verificar os recursos conhecidos e coordenar as verificações locais |
-| [MotionSites AI](plugins/motionsites-ai/) | Compor uma landing page e comparar renderizações de desktop e celular |
-| [UI/UX Pro Max](plugins/ui-ux-pro-max/) | Escolher tipografia, cores, componentes e diretrizes por tecnologia |
-| [AI UI/UX Motion Engine](plugins/ai-ui-ux-motion-engine/) | Planejar cenas, preparar vídeo para rolagem e conferir os quadros |
-| [Impeccable](plugins/impeccable/) | Revisar hierarquia, legibilidade, acessibilidade e acabamento |
-| [Brief2Motion](plugins/brief2motion/) | Selecionar padrões, implementar interações e testar o comportamento no navegador |
+| UI/UX Pro Max | Busca local de tipografia, cores, padrões e componentes |
+| MotionSites AI | Direção de arte, composição de páginas e capturas responsivas |
+| AI UI/UX Motion Engine | Planejamento de cenas, vídeo e validação de movimento |
+| Brief2Motion | Padrões de interação, WebGL, animação e testes com navegador |
+| Impeccable | Revisão visual, hierarquia e diagnóstico de interfaces |
 
-## Exemplo para o agente
+O plugin contém os cinco módulos e o coordenador. Não é preciso instalar a [edição modular](https://github.com/wesleysfavarin/sovereign-premium-web-design-suite-plugin). As integrações externas, os motores nativos e as ferramentas de navegador têm [requisitos próprios](docs/INSTALACAO.md#recursos-opcionais).
 
-> Use $premium-web-design-suite para criar uma landing page em português para um estúdio de música. Use uma única interação central, preserve uma versão sem movimento e valide o teclado em desktop e celular. Entregue o código e os resultados observados. Mantenha o projeto local.
+## Economize contexto
 
-No ChatGPT Work, quando o cliente disponibilizar a skill instalada, selecione-a com @. A disponibilidade de catálogos locais depende do cliente e das permissões da conta. Baixar o repositório não altera automaticamente sua conta.
+Para uma correção pequena, especifique o trecho e o critério de aceite.
 
-## Testes
+> Audite apenas contraste e foco do formulário. Corrija os problemas que encontrar e mostre o que mudou. Preserve o restante da página.
+
+Para ver a seleção antes de usar uma IA, execute com Python 3.10+ na raiz do projeto. Esses comandos funcionam sem rede, chaves ou créditos de modelo.
 
 ```bash
+python3 scripts/suite.py demo/DASHBOARD.md --compact
+python3 scripts/suite.py demo/BRIEF.md --compact
 python3 -B -m unittest discover -s tests -v
 ```
 
-Os testes básicos usam a biblioteca padrão do Python. Confira [os testes de navegador e os limites das medições](docs/QUALIDADE.md).
+O roteador sugere um plano por palavras-chave. O agente interpreta a intenção, implementa o site e decide quais verificações executar. O uso do ChatGPT ou Claude continua sujeito aos limites do seu plano.
 
 ## Autoria
 
-Curadoria, adaptações, orquestração e demonstração por [Wesley Favarin](https://github.com/wesleysfavarin). Os cinco projetos de origem conservam suas autorias e licenças. Este catálogo é independente e não implica endosso dos mantenedores ou da OpenAI.
-
-O código da suíte tem [licença MIT](LICENSE). Consulte as [condições de cada componente e recurso](THIRD_PARTY.md) antes de reutilizar ou redistribuir.
+Integração e demonstração por [Wesley Favarin](https://github.com/wesleysfavarin). O código de integração usa [MIT](LICENSE). A autoria, as licenças e as restrições dos módulos e das mídias estão em [THIRD_PARTY.md](THIRD_PARTY.md). Projeto independente, sem endosso oficial das plataformas ou dos autores originais.

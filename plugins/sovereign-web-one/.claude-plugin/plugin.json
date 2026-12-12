@@ -1,0 +1,11 @@
+{
+  "name": "sovereign-web-one",
+  "version": "1.0.0",
+  "description": "Crie sites, painéis SaaS e animações com cinco módulos integrados. O Web One seleciona os recursos conforme seu briefing e orienta a revisão em desktop e celular.",
+  "author": {
+    "name": "Wesley Favarin",
+    "url": "https://github.com/wesleysfavarin"
+  },
+  "repository": "https://github.com/wesleysfavarin/sovereign-web-one",
+  "license": "MIT"
+}

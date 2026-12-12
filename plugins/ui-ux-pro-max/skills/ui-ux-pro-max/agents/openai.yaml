@@ -1,4 +1,0 @@
-interface:
-  display_name: "UI/UX Pro Max"
-  short_description: "Escolha tokens, paletas e componentes para uma plataforma"
-  default_prompt: "Use $ui-ux-pro-max para esta tarefa. Escolha tokens, paletas e componentes para uma plataforma."

@@ -1,74 +1,14 @@
 {
-  "name": "sovereign-web",
+  "name": "sovereign-one",
   "interface": {
-    "displayName": "SOVEREIGN Premium Web Design Suite"
+    "displayName": "SOVEREIGN Web One"
   },
   "plugins": [
     {
-      "name": "motionsites-ai",
+      "name": "sovereign-web-one",
       "source": {
         "source": "local",
-        "path": "./plugins/motionsites-ai"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Developer Tools"
-    },
-    {
-      "name": "ui-ux-pro-max",
-      "source": {
-        "source": "local",
-        "path": "./plugins/ui-ux-pro-max"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Developer Tools"
-    },
-    {
-      "name": "ai-ui-ux-motion-engine",
-      "source": {
-        "source": "local",
-        "path": "./plugins/ai-ui-ux-motion-engine"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Developer Tools"
-    },
-    {
-      "name": "impeccable",
-      "source": {
-        "source": "local",
-        "path": "./plugins/impeccable"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Developer Tools"
-    },
-    {
-      "name": "brief2motion",
-      "source": {
-        "source": "local",
-        "path": "./plugins/brief2motion"
-      },
-      "policy": {
-        "installation": "AVAILABLE",
-        "authentication": "ON_INSTALL"
-      },
-      "category": "Developer Tools"
-    },
-    {
-      "name": "premium-web-design-suite",
-      "source": {
-        "source": "local",
-        "path": "./plugins/premium-web-design-suite"
+        "path": "./plugins/sovereign-web-one"
       },
       "policy": {
         "installation": "AVAILABLE",

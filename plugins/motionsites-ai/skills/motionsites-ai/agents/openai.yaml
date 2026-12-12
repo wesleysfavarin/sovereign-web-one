@@ -1,4 +1,0 @@
-interface:
-  display_name: "MotionSites AI"
-  short_description: "Crie uma landing page cinematográfica com mídia licenciada"
-  default_prompt: "Use $motionsites-ai para esta tarefa. Crie uma landing page cinematográfica com mídia licenciada."

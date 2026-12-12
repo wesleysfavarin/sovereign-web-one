@@ -1,4 +1,0 @@
-interface:
-  display_name: "SOVEREIGN Premium Web Design Suite"
-  short_description: "Coordene design, movimento e testes de um site premium"
-  default_prompt: "Use $premium-web-design-suite para esta tarefa. Coordene design, movimento e testes de um site premium."

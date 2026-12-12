@@ -1,4 +1,0 @@
-interface:
-  display_name: "Brief2Motion"
-  short_description: "Transforme um briefing em animações e páginas interativas"
-  default_prompt: "Use $brief2motion para esta tarefa. Transforme um briefing em animações e páginas interativas."

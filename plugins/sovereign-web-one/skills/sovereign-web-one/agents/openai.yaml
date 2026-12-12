@@ -1,0 +1,4 @@
+interface:
+  display_name: "SOVEREIGN Web One"
+  short_description: "Crie sites, dashboards e animações com cinco módulos"
+  default_prompt: "Use $sovereign-web-one para criar uma experiência web responsiva e testar o fluxo principal."
