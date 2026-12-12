@@ -2,7 +2,7 @@
 
 **Um plugin, cinco módulos de design e um único pedido.** Descreva o que deseja criar ou revisar. O Web One escolhe os guias e as ferramentas que combinam com a tarefa. Um painel de estoque sem animação usa dois módulos. A experiência sonora Maré usa os cinco.
 
-[ChatGPT Work](docs/INSTALACAO.md#chatgpt-work) · [Claude](docs/INSTALACAO.md#claude) · [Claude Code](docs/INSTALACAO.md#claude-code) · [Codex](docs/INSTALACAO.md#codex) · [Tutorial para vídeo](docs/TUTORIAL.md) · [Créditos](THIRD_PARTY.md)
+[Copiar o prompt](#prompt-premium) · [ChatGPT Work](docs/INSTALACAO.md#chatgpt-work) · [Claude](docs/INSTALACAO.md#claude) · [Claude Code](docs/INSTALACAO.md#claude-code) · [Codex](docs/INSTALACAO.md#codex) · [Tutorial para vídeo](docs/TUTORIAL.md) · [Créditos](THIRD_PARTY.md)
 
 [![Maré, experiência sonora interativa com linhas topográficas e sol laranja](docs/images/dunas.jpg)](demo/Mare-previa.mp4)
 
@@ -23,6 +23,52 @@ Após instalar, abra uma conversa e selecione Web One. Experimente este pedido.
 | ![Montanhas em tons de violeta](docs/images/bruma.jpg) | ![Ondas em tons de verde](docs/images/mare-alta.jpg) |
 
 [Vídeo de 9 segundos](demo/Mare-previa.mp4) · [Código editável](demo/site/) · [Briefing do Maré](demo/BRIEF.md) · [Testes e limites](docs/QUALIDADE.md)
+
+## Prompt premium
+
+Depois de instalar, abra uma conversa, selecione **SOVEREIGN Web One** e copie o bloco inteiro. O exemplo pede um site cinematográfico para um estúdio fictício e já está pronto para testar.
+
+Para usar com sua marca, troque **Projeto**, **Público** e **Objetivo** e adapte a cena de abertura ao que você vende. Anexe sua identidade visual e as mídias que tiver autorização para usar.
+
+```text
+Use o SOVEREIGN Web One e combine seus cinco módulos para criar e testar
+um site premium, completo e cinematográfico em português do Brasil.
+Implemente o site agora e entregue o código-fonte pronto para rodar.
+
+Projeto — Órbita, estúdio fictício de design sonoro para cinema e jogos.
+Público — diretores e produtoras que precisam de uma trilha original.
+Objetivo — ouvir uma amostra, conhecer o trabalho e pedir um orçamento.
+
+Abra com a frase “Como soa uma tempestade em outro planeta?” e um botão
+“Ouvir a cena”. Crie uma paisagem original de partículas que se organiza
+em ondas quando o visitante ativa o som. Ao rolar, aproxime a câmera do
+relevo e transforme as ondas na linha do tempo do primeiro projeto.
+Preserve a rolagem natural. O som começa após um gesto e pode ser pausado.
+
+Construa a navegação, a abertura, três projetos com amostras e detalhes,
+serviços, processo de criação, perguntas frequentes, contato e rodapé.
+Escreva textos finais e identifique os projetos fictícios como conceitos.
+Faça o formulário validar os campos e gerar um briefing que a pessoa possa
+copiar. Sem integração real, deixe claro que nada foi enviado.
+
+Use MotionSites AI para a composição editorial e UI/UX Pro Max para definir
+tipografia, cores, espaçamento e estados dos controles. Use AI UI/UX Motion
+Engine para planejar as cenas e Brief2Motion para implementar as transições
+e interações. Com Impeccable, revise a hierarquia e a acessibilidade, corrija
+os problemas encontrados e repita os testes afetados.
+
+Respeite a tecnologia do projeto. Se começar do zero, prefira HTML, CSS e
+JavaScript. Use WebGL ou Three.js quando o efeito exigir. Garanta uma
+versão leve e estática para dispositivos sem WebGL ou com movimento reduzido.
+Use mídia original, gerada por código ou licenciada, e registre os créditos.
+Não use APIs pagas, não publique e não envie dados a terceiros.
+
+Confira a navegação e o fluxo de orçamento em 390 e 1440 px, incluindo
+teclado, foco visível, contraste, áudio, links e erros de console. Otimize
+o carregamento e inclua título, descrição e HTML semântico. Se disponíveis,
+use Playwright e Lighthouse. Entregue os arquivos, um guia curto para rodar
+e personalizar o site e um resumo dos testes executados e dos pendentes.
+```
 
 ## Por dentro do plugin
 
