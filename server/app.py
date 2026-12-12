@@ -19,7 +19,7 @@ from .core import review_motion_safety as run_motion_review
 
 def _allowed_hosts() -> list[str]:
     hosts = ["localhost", "localhost:*", "127.0.0.1", "127.0.0.1:*"]
-    for variable in ("RAILWAY_PUBLIC_DOMAIN", "MCP_ALLOWED_HOSTS"):
+    for variable in ("RAILWAY_PUBLIC_DOMAIN", "VERCEL_URL", "VERCEL_PROJECT_PRODUCTION_URL", "MCP_ALLOWED_HOSTS"):
         for value in os.getenv(variable, "").split(","):
             value = value.strip().removeprefix("https://").removeprefix("http://").rstrip("/")
             if value and value not in hosts:
