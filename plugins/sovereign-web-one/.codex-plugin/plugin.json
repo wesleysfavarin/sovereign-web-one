@@ -3,24 +3,58 @@
   "version": "1.0.0",
   "description": "Crie sites, painéis SaaS e animações com cinco módulos integrados. O Web One seleciona os recursos conforme seu briefing e orienta a revisão em desktop e celular.",
   "author": {
-    "name": "Wesley Favarin",
+    "name": "Wesley S. Favarin",
+    "email": "wesley.favarin@gmail.com",
     "url": "https://github.com/wesleysfavarin"
   },
+  "homepage": "https://github.com/wesleysfavarin/sovereign-web-one",
   "repository": "https://github.com/wesleysfavarin/sovereign-web-one",
   "license": "MIT",
+  "keywords": [
+    "web design",
+    "frontend",
+    "ui ux",
+    "motion design",
+    "accessibility"
+  ],
   "skills": "./skills/",
   "interface": {
     "displayName": "SOVEREIGN Web One",
-    "shortDescription": "Design, animação e revisão em um único plugin",
-    "longDescription": "Crie sites, painéis SaaS e animações com cinco módulos integrados. O Web One seleciona os recursos conforme seu briefing e orienta a revisão em desktop e celular.",
-    "developerName": "Wesley Favarin",
+    "shortDescription": "Build polished web experiences",
+    "longDescription": "Create and review responsive websites, landing pages, SaaS dashboards, design systems, motion, and accessible interactions. SOVEREIGN Web One combines five local guidance modules and selects only the resources relevant to the brief. It can produce source files without external services. Optional browser-based checks require compatible local tools such as Python, Node.js, Playwright, or Chromium; when they are unavailable, the plugin reports the checks as pending instead of claiming they passed.",
+    "developerName": "Wesley S. Favarin",
     "category": "Developer Tools",
     "capabilities": [
-      "Read",
-      "Write"
+      "Create websites",
+      "Review UI and UX",
+      "Plan motion and 3D",
+      "Run local quality checks"
     ],
+    "websiteURL": "https://wesleysfavarin.github.io/sovereign-web-one/",
+    "supportURL": "https://wesleysfavarin.github.io/sovereign-web-one/support.html",
+    "privacyPolicyURL": "https://wesleysfavarin.github.io/sovereign-web-one/privacy.html",
+    "termsOfServiceURL": "https://wesleysfavarin.github.io/sovereign-web-one/terms.html",
     "defaultPrompt": [
-      "Crie uma landing page responsiva para um estúdio de música. Teste teclado e movimento reduzido."
-    ]
+      "Create a responsive landing page and test its primary flow.",
+      "Review this interface for accessibility and visual hierarchy.",
+      "Add purposeful motion with a reduced-motion fallback."
+    ],
+    "brandColor": "#C63C13",
+    "brandColorDark": "#FF7043",
+    "composerIcon": "./assets/sovereign-web-one.png",
+    "logo": "./assets/sovereign-web-one.png"
+  },
+  "extensions": {
+    "com.openai": {
+      "publication": {
+        "release_notes": "Initial public release with integrated web design, motion, accessibility, and local quality workflows.",
+        "translations": {
+          "pt-BR": {
+            "subtitle": "Crie experiências web premium",
+            "description": "Crie e revise sites responsivos, landing pages, painéis SaaS, design systems, animações e interações acessíveis. O SOVEREIGN Web One combina cinco módulos locais e seleciona somente os recursos relevantes para o briefing. Ferramentas de navegador são opcionais; verificações indisponíveis são declaradas como pendentes."
+          }
+        }
+      }
+    }
   }
 }

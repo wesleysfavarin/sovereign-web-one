@@ -1,0 +1,10 @@
+.git
+.github
+.venv
+__pycache__
+*.pyc
+demo
+docs
+plugins
+qa
+tests

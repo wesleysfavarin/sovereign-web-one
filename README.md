@@ -131,6 +131,10 @@ O roteador sugere um plano por palavras-chave. O agente interpreta a intenção,
 
 Na versão 1.0.0, o Web One passou nos **8 testes locais** do catálogo. A demo passou nas **28 verificações do Brief2Motion** no Chromium 158. Consulte [o passo a passo para repetir os testes](docs/QUALIDADE.md) e os critérios que ainda exigem avaliação humana.
 
+## MCP remoto
+
+O repositório inclui um servidor MCP anônimo e somente leitura em `server/`. Ele oferece planejamento estruturado, auditoria estática de HTML/CSS e revisão de especificações de movimento sem banco de dados ou chamadas a IA paga. Consulte a [página do produto](https://wesleysfavarin.github.io/sovereign-web-one/), a [política de privacidade](https://wesleysfavarin.github.io/sovereign-web-one/privacy.html), os [termos](https://wesleysfavarin.github.io/sovereign-web-one/terms.html) e o [suporte](https://wesleysfavarin.github.io/sovereign-web-one/support.html).
+
 ## Autoria
 
-Integração e demonstração por [Wesley Favarin](https://github.com/wesleysfavarin). O código de integração usa [MIT](LICENSE). A autoria, as licenças e as restrições dos módulos e das mídias estão em [THIRD_PARTY.md](THIRD_PARTY.md). Projeto independente, sem endosso oficial das plataformas ou dos autores originais.
+Integração e demonstração por [Wesley S. Favarin](https://github.com/wesleysfavarin). O código de integração usa [MIT](LICENSE). A autoria, as licenças e as restrições dos módulos e das mídias estão em [THIRD_PARTY.md](THIRD_PARTY.md). Projeto independente, sem endosso oficial das plataformas ou dos autores originais.
