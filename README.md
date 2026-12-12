@@ -1,28 +1,57 @@
-# SOVEREIGN Web One
+<h1 align="center"><img src="docs/images/sovereign-web-one.jpg" width="100%" alt="SOVEREIGN Web One"></h1>
 
-**Um plugin, cinco módulos de design e um único pedido.** Descreva o que deseja criar ou revisar. O Web One escolhe os guias e as ferramentas que combinam com a tarefa. Um painel de estoque sem animação usa dois módulos. A experiência sonora Maré usa os cinco.
+<p align="center"><strong>Um plugin para criar, animar e revisar interfaces web.</strong><br>
+Cinco módulos integrados, do primeiro briefing ao teste no navegador.</p>
 
-[Copiar o prompt](#prompt-premium) · [ChatGPT Work](docs/INSTALACAO.md#chatgpt-work) · [Claude](docs/INSTALACAO.md#claude) · [Claude Code](docs/INSTALACAO.md#claude-code) · [Codex](docs/INSTALACAO.md#codex) · [Tutorial para vídeo](docs/TUTORIAL.md) · [Créditos](THIRD_PARTY.md)
+<p align="center">
+  <a href="#maré">Ver a demo</a> &nbsp;·&nbsp;
+  <a href="#instalação">Instalar</a> &nbsp;·&nbsp;
+  <a href="#prompt-premium">Copiar o prompt</a> &nbsp;·&nbsp;
+  <a href="docs/QUALIDADE.md">Testes</a> &nbsp;·&nbsp;
+  <a href="THIRD_PARTY.md">Licenças</a>
+</p>
 
-[![Maré, experiência sonora interativa com linhas topográficas e sol laranja](docs/images/dunas.jpg)](demo/Mare-previa.mp4)
+## Maré
 
-## Comece aqui
+**Um instrumento musical que você toca no navegador.** Troque de paisagem, ajuste a intensidade e ouça como o relevo muda de som. A imagem e o áudio são gerados no seu dispositivo. A experiência funciona offline.
 
-**Compatibilidade** — Instalação local testada no Codex CLI. Work e Claude aguardam confirmação nos aplicativos. A verificação de segurança do Work recusou o salvamento pessoal automático. Veja [os resultados e limites](docs/QUALIDADE.md).
+<a href="demo/Mare-previa.mp4"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/dunas.jpg">
+  <img src="docs/images/mare-preview.webp" width="100%" alt="Prévia do Maré. O sol muda de cor sobre três paisagens sonoras. Abrir vídeo de nove segundos.">
+</picture></a>
 
-- **Claude web ou Desktop** — Em Personalizar → Plugins → Adicionar → Adicionar marketplace, escolha repositório e informe `wesleysfavarin/sovereign-web-one`. Adicione o plugin do catálogo `sovereign-one`.
-- **ChatGPT Work no desktop** — [Baixe e extraia o projeto](https://github.com/wesleysfavarin/sovereign-web-one/archive/refs/heads/main.zip). No cliente com suporte a projetos locais, abra a pasta que contém `plugins` e `demo`. Siga o [passo a passo](docs/INSTALACAO.md#chatgpt-work) para selecionar a fonte e instalar.
-- **Só quero experimentar** — Extraia o mesmo ZIP e abra [demo/Mare.html](demo/Mare.html) no navegador. Clique em **Ouvir**, use as setas e ajuste a intensidade. O som e as paisagens são gerados localmente. O HTML aberto no GitHub mostra o código.
+<p align="center">
+  <a href="demo/Mare-previa.mp4"><strong>Assistir ao vídeo</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/wesleysfavarin/sovereign-web-one/raw/refs/heads/main/demo/Mare.html"><strong>Baixar o site interativo</strong></a> &nbsp;·&nbsp;
+  <a href="demo/site/"><strong>Explorar o código</strong></a>
+</p>
 
-Após instalar, abra uma conversa e selecione Web One. Experimente este pedido.
+O vídeo tem 9 segundos e é silencioso. Para ouvir a demo, abra o arquivo **Mare.html** no navegador e clique em **Ouvir**. Use **←** e **→** para trocar de cena. Se o navegador exibir o código, [baixe o ZIP](https://github.com/wesleysfavarin/sovereign-web-one/archive/refs/heads/main.zip), extraia e abra `demo/Mare.html`.
 
-> Crie uma página para um estúdio de música independente. Use um pôster interativo com três ambientes sonoros, áudio só após o clique e uma opção de pausar o movimento. Teste o teclado e o celular. Entregue os arquivos locais, sem publicar.
+| [Dunas](docs/images/dunas.jpg) | [Bruma](docs/images/bruma.jpg) | [Maré alta](docs/images/mare-alta.jpg) |
+|:---:|:---:|:---:|
+| ![Sol laranja sobre dunas](docs/images/dunas.jpg) | ![Montanhas e sol violeta](docs/images/bruma.jpg) | ![Ondas e sol verde](docs/images/mare-alta.jpg) |
 
-| Bruma | Maré alta |
-|---|---|
-| ![Montanhas em tons de violeta](docs/images/bruma.jpg) | ![Ondas em tons de verde](docs/images/mare-alta.jpg) |
+Explore o [briefing original](demo/BRIEF.md), a [direção de arte](demo/DESIGN.md) e o [roteiro para gravar um tutorial](docs/TUTORIAL.md).
 
-[Vídeo de 9 segundos](demo/Mare-previa.mp4) · [Código editável](demo/site/) · [Briefing do Maré](demo/BRIEF.md) · [Testes e limites](docs/QUALIDADE.md)
+## Instalação
+
+Escolha o seu ambiente. O catálogo `sovereign-one` oferece uma única instalação com os cinco módulos.
+
+| Ambiente | Como começar | Validação |
+|---|---|---|
+| [Codex CLI](docs/INSTALACAO.md#codex) | Registre o catálogo e instale o plugin com os comandos abaixo | Instalação local testada |
+| [ChatGPT Work](docs/INSTALACAO.md#chatgpt-work) | Abra o projeto local no desktop e confira a fonte em Plugins | Catálogo local pendente de validação no app |
+| [Claude](docs/INSTALACAO.md#claude) | Em Personalizar → Plugins, adicione o marketplace `wesleysfavarin/sovereign-web-one` | Pendente de validação no app |
+| [Claude Code](docs/INSTALACAO.md#claude-code) | Adicione o marketplace pelo terminal e instale o Web One | Pendente de validação na CLI |
+
+```bash
+codex plugin marketplace add wesleysfavarin/sovereign-web-one
+codex plugin add sovereign-web-one@sovereign-one
+codex plugin list
+```
+
+> **ChatGPT Work** — A verificação de segurança recusou o salvamento pessoal automático. Confira [as limitações e os requisitos de instalação](docs/INSTALACAO.md#chatgpt-work) antes de começar.
 
 ## Prompt premium
 
@@ -97,6 +126,10 @@ python3 -B -m unittest discover -s tests -v
 ```
 
 O roteador sugere um plano por palavras-chave. O agente interpreta a intenção, implementa o site e decide quais verificações executar. O uso do ChatGPT ou Claude continua sujeito aos limites do seu plano.
+
+## Qualidade e reprodução
+
+Na versão 1.0.0, o Web One passou nos **8 testes locais** do catálogo. A demo passou nas **28 verificações do Brief2Motion** no Chromium 158. Consulte [o passo a passo para repetir os testes](docs/QUALIDADE.md) e os critérios que ainda exigem avaliação humana.
 
 ## Autoria
 
